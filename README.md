@@ -1,6 +1,6 @@
 # Elias Sánchez
 
-Estudio Ciencias de la Computación en la BUAP, en Puebla. Voy en el último semestre.
+ingeniero en  Ciencias de la Computación en la BUAP, en Puebla. Voy en el último semestre.
 
 Hago sobre todo backend con Java y Spring Boot. Uso Debian. En mis ratos libres le meto mano a consolas portátiles baratas.
 
